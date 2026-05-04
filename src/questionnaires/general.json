@@ -1,9 +1,9 @@
 {
-    "intro": "西安交通大学学生对跨性别及性别多元群体的认知与接受态度调查\n\n亲爱的同学：\n您好！本问卷旨在了解西安交通大学学生对跨性别及性别多元（TGD）群体的认知与接受情况。问卷完全匿名，所有数据仅用于学术研究，您可以随时退出。完成本问卷约需7-9分钟。\n感谢您的支持！",
+    "intro": "西安交通大学学生对跨性别及性别多元群体的认知与接受态度调查\n\n亲爱的同学：\n您好！我是西安交通大学的一名学生，目前正在完成英文学术论文写作课程的阶段性研究项目。本问卷旨在了解西安交通大学学生对跨性别及性别多元（TGD）群体的认知与接受态度。\n\n问卷采用完全匿名方式，所有数据仅用于本课程学术研究。您可以随时退出填写。完成本问卷大约需要3-5分钟。\n非常感谢您的支持！",
     "subsections": [
         {
             "type": "plain",
-            "intro": "第一部分：基本信息",
+            "intro": "第一部分：基本信息\n这一部分主要收集您的基本信息，以便我们分析不同背景学生的认知和态度差异。请您根据实际情况选择或填写。",
             "questions": [
                 {
                     "type": "sc",
@@ -94,7 +94,7 @@
         },
         {
             "type": "plain",
-            "intro": "第二部分：认知与信息来源",
+            "intro": "第二部分：认知与信息来源\n这一部分旨在了解您对跨性别及性别多元相关概念的认知程度，以及您主要通过哪些渠道获取相关信息。",
             "questions": [
                 {
                     "type": "sc",
@@ -137,11 +137,13 @@
                     "type": "mc",
                     "question": "您主要通过哪些渠道了解跨性别/性别多元相关信息？（可多选）",
                     "options": [
-                        "社交媒体（抖音、小红书、微博等）",
+                        "社交媒体",
                         "新闻报道",
                         "影视剧/文学作品",
                         "学校课程或讲座",
-                        "身边朋友"
+                        "身边朋友",
+                        "书籍/学术文章",
+                        "短视频平台"
                     ],
                     "include_arb_input": true,
                     "arb_input_hint": "其他（请说明）",
@@ -173,134 +175,179 @@
                     ],
                     "shuffle": false,
                     "optional": false
+                },
+                {
+                    "type": "sc",
+                    "question": "您是否愿意主动了解更多关于跨性别/性别多元的知识？",
+                    "options": [
+                        "非常愿意",
+                        "愿意",
+                        "中立",
+                        "不太愿意",
+                        "完全不愿意"
+                    ],
+                    "shuffle": false,
+                    "optional": false
                 }
             ]
         },
         {
             "type": "plain",
-            "intro": "第三部分：接受态度\n（1=强烈反对　2=反对　3=中立　4=同意　5=强烈同意）",
+            "intro": "第三部分：接受态度\n这一部分通过一系列陈述句来评估您对跨性别及性别多元同学的接受态度。请您根据自己的真实想法选择最符合的选项。",
             "questions": [
                 {
                     "type": "likert",
                     "question": "我愿意和跨性别/性别多元同学成为普通朋友。",
-                    "question_reverse": "我不愿意和跨性别/性别多元同学成为朋友。",
-                    "shuffle": true,
+                    "question_reverse": "我不愿意和跨性别/性别多元同学成为普通朋友。",
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
-                    "question": "我愿意和他们一起参加小组讨论或团队活动。",
-                    "question_reverse": "我不愿意和他们一起参加小组讨论或团队活动。",
-                    "shuffle": true,
+                    "question": "我愿意和跨性别/性别多元同学一起参加小组讨论或团队活动。",
+                    "question_reverse": "我不愿意和跨性别/性别多元同学一起参加小组讨论或团队活动。",
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
-                    "question": "我愿意和他们同班上课。",
-                    "question_reverse": "我不愿意和他们同班上课。",
-                    "shuffle": true,
+                    "question": "我愿意和跨性别/性别多元同学同班上课。",
+                    "question_reverse": "我不愿意和跨性别/性别多元同学同班上课。",
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
                     "question": "如果可以选择的话，我愿意和跨性别/性别多元同学同住一个宿舍。",
                     "question_reverse": "如果可以选择的话，我不愿意和跨性别/性别多元同学同住一个宿舍。",
-                    "shuffle": true,
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
-                    "question": "如果室友是跨性别者，我完全可以接受。",
-                    "question_reverse": "如果室友是跨性别者，我无法接受。",
-                    "shuffle": true,
+                    "question": "如果我的室友是跨性别者，我完全可以接受。",
+                    "question_reverse": "如果我的室友是跨性别者，我无法接受。",
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
-                    "question": "我愿意和他们共用浴室或卫生间。",
-                    "question_reverse": "我不愿意和他们共用浴室或卫生间。",
-                    "shuffle": true,
+                    "question": "我愿意和跨性别/性别多元同学共用浴室或卫生间。",
+                    "question_reverse": "我不愿意和跨性别/性别多元同学共用浴室或卫生间。",
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
                     "question": "学校应该为跨性别学生提供独立或中性卫生间。",
                     "question_reverse": "学校不应该为跨性别学生提供独立或中性卫生间。",
-                    "shuffle": true,
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
-                    "question": "学校应允许跨性别学生按照其认同的性别使用相应设施。",
-                    "question_reverse": "学校只应允许跨性别学生按照其身份证件记载的性别使用相应设施。",
-                    "shuffle": true,
+                    "question": "学校应允许跨性别学生按照其认同的性别使用卫生间。",
+                    "question_reverse": "学校不应允许跨性别学生按照其认同的性别使用卫生间。",
                     "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "学校应允许跨性别学生按照其认同的性别使用浴室。",
+                    "question_reverse": "学校不应允许跨性别学生按照其认同的性别使用浴室。",
+                    "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
                     "question": "我支持学校开设性别多元相关的选修课程或讲座。",
                     "question_reverse": "我反对学校开设性别多元相关的选修课程或讲座。",
-                    "shuffle": true,
                     "options": 5,
-                    "optional": false
-                },
-                {
-                    "type": "likert",
-                    "question": "如果我的室友是跨性别或性别多元身份，我会感到不自在。",
-                    "question_reverse": "如果我的室友是跨性别或性别多元身份，我不会感到不自在。",
                     "shuffle": true,
-                    "options": 5,
-                    "optional": false
-                },
-                {
-                    "type": "likert",
-                    "question": "跨性别身份属于个人隐私，不应在校园中公开讨论。",
-                    "question_reverse": "跨性别身份可以在校园中公开讨论。",
-                    "shuffle": true,
-                    "options": 5,
                     "optional": false
                 },
                 {
                     "type": "likert",
                     "question": "如果看到有人歧视跨性别同学，我会出面制止或劝说。",
                     "question_reverse": "如果看到有人歧视跨性别同学，我不会出面干预。",
-                    "shuffle": true,
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
-                    "question": "我可以接受和跨性别同学共用浴室或卫生间。",
-                    "question_reverse": "我无法接受和跨性别同学共用浴室或卫生间。",
-                    "shuffle": true,
+                    "question": "跨性别学生在校园中应享有和普通学生完全同等的权利。",
+                    "question_reverse": "跨性别学生在校园中不应享有和普通学生完全同等的权利。",
                     "options": 5,
+                    "shuffle": true,
                     "optional": false
                 },
                 {
                     "type": "likert",
-                    "question": "总体而言，我对跨性别和性别多元群体持支持和接纳的态度。",
-                    "question_reverse": "总体而言，我对跨性别和性别多元群体持反对或不接纳的态度。",
-                    "shuffle": true,
+                    "question": "学校应该对教职工进行性别多元相关培训。",
+                    "question_reverse": "学校不需要对教职工进行性别多元相关培训。",
                     "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "如果我的朋友是跨性别者，我会继续保持友情。",
+                    "question_reverse": "如果我的朋友是跨性别者，我可能会疏远他/她。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "高校应该制定专门政策保护跨性别学生的权益。",
+                    "question_reverse": "高校不需要制定专门政策保护跨性别学生的权益。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我支持跨性别学生参加与其认同性别一致的体育活动。",
+                    "question_reverse": "我不支持跨性别学生参加与其认同性别一致的体育活动。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我在公开场合看到跨性别人士不会感到不舒服。",
+                    "question_reverse": "我在公开场合看到跨性别人士会感到不舒服。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "总体而言，我支持社会和学校对跨性别及性别多元群体采取更包容的态度。",
+                    "question_reverse": "总体而言，我不支持社会和学校对跨性别及性别多元群体采取更包容的态度。",
+                    "options": 5,
+                    "shuffle": true,
                     "optional": false
                 }
             ]
         },
         {
             "type": "plain",
-            "intro": "第四部分：开放性问题",
+            "intro": "第四部分：开放性问题\n这一部分提供一些开放性问题，欢迎您分享更多想法和建议。这些问题都是可选的，您可以根据自己的意愿选择回答。",
             "questions": [
                 {
                     "type": "text",
-                    "question": "您认为当前西安交通大学在支持跨性别/性别多元学生方面最需要改进的是什么？",
+                    "question": "您对学校或社会在性别多元议题上的看法是什么？",
                     "optional": true
                 },
                 {
