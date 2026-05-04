@@ -1,0 +1,622 @@
+{
+    "intro": "跨性别及性别多元人士在高校中的认可与接受状况调查\n\n您好！本问卷旨在了解跨性别及性别多元（TGD）人士在高校中的被认可与接受情况。问卷完全匿名，所有数据仅用于学术研究，您可以随时退出。完成约需12-15分钟。感谢您的宝贵参与！",
+    "subsections": [
+        {
+            "type": "plain",
+            "intro": "第一部分：基本信息",
+            "questions": [
+                {
+                    "type": "sc",
+                    "question": "您的年龄段是？",
+                    "options": [
+                        "18岁以下",
+                        "18-22岁",
+                        "23-25岁",
+                        "26岁以上"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                },
+                {
+                    "type": "sc",
+                    "question": "您的性别认同是？",
+                    "options": [
+                        "男性",
+                        "女性",
+                        "非二元性别",
+                        "性别流动",
+                        "性别酷儿",
+                        "其他",
+                        "不愿透露"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                },
+                {
+                    "type": "sc",
+                    "question": "您目前身份证件记载的性别是？",
+                    "options": [
+                        "男性",
+                        "女性",
+                        "其他",
+                        "不愿透露"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                },
+                {
+                    "type": "sc",
+                    "question": "您的出生时指派性别（Assigned Sex at Birth）是？",
+                    "options": [
+                        "男性",
+                        "女性",
+                        "其他",
+                        "不愿透露"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                },
+                {
+                    "type": "sc",
+                    "question": "您目前的外在表达/呈现性别是？",
+                    "options": [
+                        "男性",
+                        "女性",
+                        "中性/混合",
+                        "其他",
+                        "不愿透露"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                },
+                {
+                    "type": "sc",
+                    "question": "您目前是否正在大学就读？",
+                    "options": [
+                        "是",
+                        "否（已毕业）",
+                        "其他"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                },
+                {
+                    "type": "text",
+                    "question": "您目前就读（或曾就读）的院校名称是？（可选）",
+                    "optional": true
+                },
+                {
+                    "type": "sc",
+                    "question": "您的专业类别属于？",
+                    "options": [
+                        "理工科",
+                        "医科",
+                        "文科/社科",
+                        "经管法",
+                        "其他"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                },
+                {
+                    "type": "sc",
+                    "question": "您是否有宗教信仰？",
+                    "options": [
+                        "是",
+                        "否",
+                        "不愿透露"
+                    ],
+                    "shuffle": false,
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "type": "plain",
+            "intro": "第二部分：校园接受程度与经历\n（1=强烈不同意　2=不同意　3=中立　4=同意　5=强烈同意）",
+            "questions": [
+                {
+                    "type": "likert",
+                    "question": "在学校里，我总体感到被同学接受。",
+                    "question_reverse": "在学校里，我总体感到不被同学接受。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "在学校里，我总体感到被老师接受。",
+                    "question_reverse": "在学校里，我总体感到不被老师接受。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我在宿舍/寝室环境中感到安全和被尊重。",
+                    "question_reverse": "我在宿舍/寝室环境中感到不安全或不被尊重。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我在学校使用卫生间时感到舒适和安全。",
+                    "question_reverse": "我在学校使用卫生间时感到不舒适或不安全。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我经常被老师或同学使用错误的姓名或代词。",
+                    "question_reverse": "我很少被老师或同学使用错误的姓名或代词。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我在校园中遭遇过因性别身份而产生的歧视或排挤。",
+                    "question_reverse": "我在校园中很少遭遇因性别身份而产生的歧视或排挤。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "学校行政人员能尊重我的性别认同。",
+                    "question_reverse": "学校行政人员不能尊重我的性别认同。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我感到学校整体对性别多元是包容的。",
+                    "question_reverse": "我感到学校整体对性别多元是不包容的。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我在参与社团或集体活动时感到被接纳。",
+                    "question_reverse": "我在参与社团或集体活动时感到不被接纳。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "室友和同学尊重我的性别表达。",
+                    "question_reverse": "室友和同学不尊重我的性别表达。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我对学校目前的性别友好程度感到满意。",
+                    "question_reverse": "我对学校目前的性别友好程度感到不满意。",
+                    "options": 5,
+                    "shuffle": true,
+                    "optional": false
+                }
+            ]
+        },
+        {
+            "type": "scale",
+            "intro": "第三部分：焦虑自评量表 (SAS)\n请根据您最近一周的实际感受回答（1=很少有　2=有时有　3=大部分时间有　4=绝大部分或全部时间有）",
+            "questions": [
+                {
+                    "type": "likert",
+                    "question": "我觉得比平常容易紧张和着急。",
+                    "question_reverse": "我觉得比平常不容易紧张和着急。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我无缘无故地感到害怕。",
+                    "question_reverse": "我无缘无故地不感到害怕。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我容易心里烦乱或觉得惊恐。",
+                    "question_reverse": "我不容易心里烦乱或觉得惊恐。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我觉得我可能将要发疯。",
+                    "question_reverse": "我不觉得我可能将要发疯。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我觉得一切都很好，也不会发生什么不幸。",
+                    "question_reverse": "我觉得一切都不好，会发生不幸。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我手脚发抖打颤。",
+                    "question_reverse": "我手脚不发抖打颤。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我因为头痛、颈痛和背痛而苦恼。",
+                    "question_reverse": "我不因为头痛、颈痛和背痛而苦恼。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我感觉容易衰弱和疲乏。",
+                    "question_reverse": "我不容易衰弱和疲乏。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我觉得心跳得很快。",
+                    "question_reverse": "我不觉得心跳得很快。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我容易晕倒。",
+                    "question_reverse": "我不容易晕倒。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我感到身体发热或发冷。",
+                    "question_reverse": "我不感到身体发热或发冷。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我因为一阵阵头晕而苦恼。",
+                    "question_reverse": "我不因为一阵阵头晕而苦恼。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我感到呼吸困难。",
+                    "question_reverse": "我不感到呼吸困难。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我手脚麻木和刺痛。",
+                    "question_reverse": "我不手脚麻木和刺痛。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我因为胃痛和消化不良而苦恼。",
+                    "question_reverse": "我不因为胃痛和消化不良而苦恼。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我不得不经常小便。",
+                    "question_reverse": "我不必经常小便。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我的手常常是湿冷的。",
+                    "question_reverse": "我的手常常是干燥温暖的。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我脸红发热。",
+                    "question_reverse": "我不脸红发热。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我难以入睡并且睡眠不好。",
+                    "question_reverse": "我容易入睡并且睡得很好。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我做恶梦。",
+                    "question_reverse": "我不做恶梦。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                }
+            ],
+            "result_mapping": [
+                {
+                    "range": [
+                        20,
+                        49
+                    ],
+                    "result": "正常"
+                },
+                {
+                    "range": [
+                        50,
+                        59
+                    ],
+                    "result": "轻度焦虑"
+                },
+                {
+                    "range": [
+                        60,
+                        69
+                    ],
+                    "result": "中度焦虑"
+                },
+                {
+                    "range": [
+                        70,
+                        80
+                    ],
+                    "result": "重度焦虑"
+                }
+            ]
+        },
+        {
+            "type": "scale",
+            "intro": "第四部分：抑郁自评量表 (SDS)\n请根据您最近一周的实际感受回答（1=很少有　2=有时有　3=大部分时间有　4=绝大部分或全部时间有）",
+            "questions": [
+                {
+                    "type": "likert",
+                    "question": "我觉得闷闷不乐，情绪低沉。",
+                    "question_reverse": "我不觉得闷闷不乐，情绪低沉。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我觉得一天之中早晨最差。",
+                    "question_reverse": "我觉得一天之中早晨最好。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我一阵阵哭出来或觉得想哭。",
+                    "question_reverse": "我不觉得想哭。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我晚上睡眠不好。",
+                    "question_reverse": "我晚上睡眠很好。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我吃得比平常少。",
+                    "question_reverse": "我吃得跟平常一样多。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我与异性密切接触时感到不愉快。",
+                    "question_reverse": "我与异性密切接触时和以往一样感到愉快。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我发觉我的体重在下降。",
+                    "question_reverse": "我不觉得我的体重在下降。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我有便秘的苦恼。",
+                    "question_reverse": "我没有便秘的苦恼。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我的心跳比平常快。",
+                    "question_reverse": "我的心跳和平常一样。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我无缘无故地感到疲乏。",
+                    "question_reverse": "我不感到疲乏。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我的头脑不如平常清楚。",
+                    "question_reverse": "我的头脑和平常一样清楚。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我做事情感到困难。",
+                    "question_reverse": "我做事情和平常一样不觉得困难。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我觉得不安而平静不下来。",
+                    "question_reverse": "我觉得平静。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我对将来不抱希望。",
+                    "question_reverse": "我对将来抱有希望。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我比平常容易生气激动。",
+                    "question_reverse": "我不容易生气激动。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我觉得作出决定很困难。",
+                    "question_reverse": "我觉得作出决定是容易的。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我觉得自己没用。",
+                    "question_reverse": "我觉得自己是个有用的人，有人需要我。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我的生活过得没意思。",
+                    "question_reverse": "我的生活过得很有意思。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "我认为如果我死了别人会生活得好些。",
+                    "question_reverse": "我不认为如果我死了别人会生活得好些。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                },
+                {
+                    "type": "likert",
+                    "question": "平常感兴趣的事我不再感兴趣。",
+                    "question_reverse": "平常感兴趣的事我仍然感兴趣。",
+                    "options": 4,
+                    "shuffle": true,
+                    "optional": false
+                }
+            ],
+            "result_mapping": [
+                {
+                    "range": [
+                        20,
+                        52
+                    ],
+                    "result": "正常"
+                },
+                {
+                    "range": [
+                        53,
+                        62
+                    ],
+                    "result": "轻度抑郁"
+                },
+                {
+                    "range": [
+                        63,
+                        72
+                    ],
+                    "result": "中度抑郁"
+                },
+                {
+                    "range": [
+                        73,
+                        80
+                    ],
+                    "result": "重度抑郁"
+                }
+            ]
+        },
+        {
+            "type": "plain",
+            "intro": "第五部分：开放性问题",
+            "questions": [
+                {
+                    "type": "text",
+                    "question": "您在高校生活中遇到的最大困难或挑战是什么？",
+                    "optional": true
+                },
+                {
+                    "type": "text",
+                    "question": "您认为高校应该如何改善对跨性别及性别多元学生的支持？",
+                    "optional": true
+                },
+                {
+                    "type": "text",
+                    "question": "您对本问卷还有其他补充或感想吗？",
+                    "optional": true
+                }
+            ]
+        }
+    ]
+}
