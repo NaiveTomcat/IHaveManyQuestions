@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-gray-50 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="bg-gray-50 py-8 px-4 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto">
       <!-- Questionnaire Intro Page (global intro shown first) -->
       <div v-if="showQuestionnaireIntro && questionnaireData?.intro" class="bg-white rounded-lg shadow-md p-8 mb-8">
@@ -210,7 +210,7 @@ function completeSubsection() {
   subsectionStarted.value = false
 }
 
-function submitQuestionnaire() {
+async function submitQuestionnaire() {
   // end timing for current subsection if running
   if (typeof (store as any).endSubsectionTimer === 'function') {
     (store as any).endSubsectionTimer(currentSubsectionIndex.value)
@@ -223,5 +223,32 @@ function submitQuestionnaire() {
   store.completeQuestionnaire()
   const response = store.buildResponse()
   console.log('问卷提交结果:', response)
+
+  // Get questionnaire name from URL query
+  const params = new URLSearchParams(window.location.search)
+  const questionnaireName = params.get('questionnaire') || 'general'
+
+  // Submit to API
+  try {
+    const res = await fetch(`/api/submit?questionnaire=${encodeURIComponent(questionnaireName)}`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(response),
+    })
+
+    if (!res.ok) {
+      console.error('提交失败:', res.statusText)
+      alert('问卷提交失败，请重试')
+      return
+    }
+
+    const result = await res.json()
+    console.log('提交成功:', result)
+  } catch (error) {
+    console.error('提交出错:', error)
+    alert('问卷提交出错，请重试')
+  }
 }
 </script>

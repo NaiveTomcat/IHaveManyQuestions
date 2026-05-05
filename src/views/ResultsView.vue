@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-gray-50 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="bg-gray-50 py-8 px-4 sm:px-6 lg:px-8">
     <div class="max-w-4xl mx-auto">
       <div class="bg-white rounded-lg shadow-md p-8">
         <h1 class="text-4xl font-bold mb-8 text-center text-gray-900">

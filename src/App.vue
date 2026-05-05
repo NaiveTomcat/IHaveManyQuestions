@@ -1,13 +1,19 @@
 <template>
-  <div class="min-h-screen bg-gray-50">
-    <QuestionnaireView v-if="store.questionnaireData && !store.state.completed" />
-    <ResultsView v-else-if="store.state.completed" />
-    <div v-else class="flex items-center justify-center min-h-screen">
-      <div class="text-center">
-        <h1 class="text-3xl font-bold mb-4">问卷系统</h1>
-        <p class="text-gray-600 mb-6">正在加载问卷...</p>
+  <div class="flex flex-col min-h-screen bg-gray-50">
+    <div class="flex-1">
+      <QuestionnaireView v-if="store.questionnaireData && !store.state.completed" />
+      <ResultsView v-else-if="store.state.completed" />
+      <div v-else class="flex items-center justify-center min-h-screen">
+        <div class="text-center">
+          <h1 class="text-3xl font-bold mb-4">问卷系统</h1>
+          <p class="text-gray-600 mb-6">正在加载问卷...</p>
+        </div>
       </div>
     </div>
+    <!-- ICP备案Footer -->
+    <footer class="bg-white border-t border-gray-200 py-6 text-center text-gray-600 text-sm">
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 transition-colors">陕ICP备2026000917号-1</a>
+    </footer>
   </div>
 </template>
 

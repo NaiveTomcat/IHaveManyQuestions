@@ -1,0 +1,606 @@
+{
+  "timestamp": "2026-05-04T23:41:36.405Z",
+  "subsectionResults": [
+    {
+      "subsectionIndex": 0,
+      "type": "plain",
+      "answers": [
+        {
+          "questionIndex": 0,
+          "subsectionIndex": 0,
+          "question": "您的性别是？",
+          "questionType": "sc",
+          "answer": "女"
+        },
+        {
+          "questionIndex": 1,
+          "subsectionIndex": 0,
+          "question": "您的年龄段是？",
+          "questionType": "sc",
+          "answer": "18-22岁"
+        },
+        {
+          "questionIndex": 2,
+          "subsectionIndex": 0,
+          "question": "您的年级是？",
+          "questionType": "sc",
+          "answer": "大二"
+        },
+        {
+          "questionIndex": 3,
+          "subsectionIndex": 0,
+          "question": "您的专业类别属于？",
+          "questionType": "sc",
+          "answer": "理工科"
+        },
+        {
+          "questionIndex": 4,
+          "subsectionIndex": 0,
+          "question": "您目前主要居住在？",
+          "questionType": "sc",
+          "answer": "学校宿舍"
+        },
+        {
+          "questionIndex": 5,
+          "subsectionIndex": 0,
+          "question": "您是否有宗教信仰？",
+          "questionType": "sc",
+          "answer": "否"
+        },
+        {
+          "questionIndex": 6,
+          "subsectionIndex": 0,
+          "question": "您是否认识身边有跨性别或性别多元身份的同学/朋友？",
+          "questionType": "sc",
+          "answer": "是"
+        }
+      ],
+      "durationSeconds": 11.9
+    },
+    {
+      "subsectionIndex": 1,
+      "type": "plain",
+      "answers": [
+        {
+          "questionIndex": 0,
+          "subsectionIndex": 1,
+          "question": "您对“跨性别”（Transgender）这一概念的了解程度是？",
+          "questionType": "sc",
+          "answer": "比较了解"
+        },
+        {
+          "questionIndex": 1,
+          "subsectionIndex": 1,
+          "question": "您对“性别多元”（如非二元性别、性别流动等）的了解程度是？",
+          "questionType": "sc",
+          "answer": "有基本了解"
+        },
+        {
+          "questionIndex": 2,
+          "subsectionIndex": 1,
+          "question": "您是否在学校课程或讲座中学习过与性别多元相关的知识？",
+          "questionType": "sc",
+          "answer": "不记得"
+        },
+        {
+          "questionIndex": 3,
+          "subsectionIndex": 1,
+          "question": "您主要通过哪些渠道了解跨性别/性别多元相关信息？（可多选）",
+          "questionType": "mc",
+          "answer": [
+            "社交媒体",
+            "身边朋友",
+            "这里"
+          ]
+        },
+        {
+          "questionIndex": 4,
+          "subsectionIndex": 1,
+          "question": "您认为目前社会对跨性别群体的整体接受程度如何？",
+          "questionType": "sc",
+          "answer": "中等"
+        },
+        {
+          "questionIndex": 5,
+          "subsectionIndex": 1,
+          "question": "您认为学校对性别多元学生的重视程度如何？",
+          "questionType": "sc",
+          "answer": "完全不重视"
+        },
+        {
+          "questionIndex": 6,
+          "subsectionIndex": 1,
+          "question": "您是否愿意主动了解更多关于跨性别/性别多元的知识？",
+          "questionType": "sc",
+          "answer": "中立"
+        }
+      ],
+      "durationSeconds": 20.78
+    },
+    {
+      "subsectionIndex": 2,
+      "type": "plain",
+      "answers": [
+        {
+          "questionIndex": 0,
+          "subsectionIndex": 2,
+          "question": "我愿意和跨性别/性别多元同学成为普通朋友。",
+          "questionType": "likert",
+          "answer": 2,
+          "score": 4,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 1,
+          "subsectionIndex": 2,
+          "question": "我愿意和跨性别/性别多元同学一起参加小组讨论或团队活动。",
+          "questionType": "likert",
+          "answer": 4,
+          "score": 2,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 2,
+          "subsectionIndex": 2,
+          "question": "我愿意和跨性别/性别多元同学同班上课。",
+          "questionType": "likert",
+          "answer": 2,
+          "score": 2,
+          "isReversed": false
+        },
+        {
+          "questionIndex": 3,
+          "subsectionIndex": 2,
+          "question": "如果可以选择的话，我愿意和跨性别/性别多元同学同住一个宿舍。",
+          "questionType": "likert",
+          "answer": 1,
+          "score": 1,
+          "isReversed": false
+        },
+        {
+          "questionIndex": 4,
+          "subsectionIndex": 2,
+          "question": "如果我的室友是跨性别者，我完全可以接受。",
+          "questionType": "likert",
+          "answer": 3,
+          "score": 3,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 5,
+          "subsectionIndex": 2,
+          "question": "我愿意和跨性别/性别多元同学共用浴室或卫生间。",
+          "questionType": "likert",
+          "answer": 5,
+          "score": 5,
+          "isReversed": false
+        },
+        {
+          "questionIndex": 6,
+          "subsectionIndex": 2,
+          "question": "学校应该为跨性别学生提供独立或中性卫生间。",
+          "questionType": "likert",
+          "answer": 4,
+          "score": 2,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 7,
+          "subsectionIndex": 2,
+          "question": "学校应允许跨性别学生按照其认同的性别使用卫生间。",
+          "questionType": "likert",
+          "answer": 2,
+          "score": 4,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 8,
+          "subsectionIndex": 2,
+          "question": "学校应允许跨性别学生按照其认同的性别使用浴室。",
+          "questionType": "likert",
+          "answer": 4,
+          "score": 2,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 9,
+          "subsectionIndex": 2,
+          "question": "我支持学校开设性别多元相关的选修课程或讲座。",
+          "questionType": "likert",
+          "answer": 3,
+          "score": 3,
+          "isReversed": false
+        },
+        {
+          "questionIndex": 10,
+          "subsectionIndex": 2,
+          "question": "如果看到有人歧视跨性别同学，我会出面制止或劝说。",
+          "questionType": "likert",
+          "answer": 1,
+          "score": 5,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 11,
+          "subsectionIndex": 2,
+          "question": "跨性别学生在校园中应享有和普通学生完全同等的权利。",
+          "questionType": "likert",
+          "answer": 5,
+          "score": 1,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 12,
+          "subsectionIndex": 2,
+          "question": "学校应该对教职工进行性别多元相关培训。",
+          "questionType": "likert",
+          "answer": 2,
+          "score": 4,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 13,
+          "subsectionIndex": 2,
+          "question": "如果我的朋友是跨性别者，我会继续保持友情。",
+          "questionType": "likert",
+          "answer": 4,
+          "score": 4,
+          "isReversed": false
+        },
+        {
+          "questionIndex": 14,
+          "subsectionIndex": 2,
+          "question": "高校应该制定专门政策保护跨性别学生的权益。",
+          "questionType": "likert",
+          "answer": 1,
+          "score": 1,
+          "isReversed": false
+        },
+        {
+          "questionIndex": 15,
+          "subsectionIndex": 2,
+          "question": "我支持跨性别学生参加与其认同性别一致的体育活动。",
+          "questionType": "likert",
+          "answer": 3,
+          "score": 3,
+          "isReversed": true
+        },
+        {
+          "questionIndex": 16,
+          "subsectionIndex": 2,
+          "question": "我在公开场合看到跨性别人士不会感到不舒服。",
+          "questionType": "likert",
+          "answer": 5,
+          "score": 5,
+          "isReversed": false
+        },
+        {
+          "questionIndex": 17,
+          "subsectionIndex": 2,
+          "question": "总体而言，我支持社会和学校对跨性别及性别多元群体采取更包容的态度。",
+          "questionType": "likert",
+          "answer": 3,
+          "score": 3,
+          "isReversed": true
+        }
+      ],
+      "durationSeconds": 28.15
+    },
+    {
+      "subsectionIndex": 3,
+      "type": "plain",
+      "answers": [
+        {
+          "questionIndex": 0,
+          "subsectionIndex": 3,
+          "question": "您对学校或社会在性别多元议题上的看法是什么？",
+          "questionType": "text",
+          "answer": null
+        },
+        {
+          "questionIndex": 1,
+          "subsectionIndex": 3,
+          "question": "您对本问卷内容或题目设计有何补充意见？",
+          "questionType": "text",
+          "answer": null
+        },
+        {
+          "questionIndex": 2,
+          "subsectionIndex": 3,
+          "question": "您还有其他想表达的想法吗？",
+          "questionType": "text",
+          "answer": "没有🈚️"
+        }
+      ],
+      "durationSeconds": 12.95
+    }
+  ],
+  "allAnswers": [
+    {
+      "questionIndex": 0,
+      "subsectionIndex": 0,
+      "question": "您的性别是？",
+      "questionType": "sc",
+      "answer": "女"
+    },
+    {
+      "questionIndex": 1,
+      "subsectionIndex": 0,
+      "question": "您的年龄段是？",
+      "questionType": "sc",
+      "answer": "18-22岁"
+    },
+    {
+      "questionIndex": 2,
+      "subsectionIndex": 0,
+      "question": "您的年级是？",
+      "questionType": "sc",
+      "answer": "大二"
+    },
+    {
+      "questionIndex": 3,
+      "subsectionIndex": 0,
+      "question": "您的专业类别属于？",
+      "questionType": "sc",
+      "answer": "理工科"
+    },
+    {
+      "questionIndex": 4,
+      "subsectionIndex": 0,
+      "question": "您目前主要居住在？",
+      "questionType": "sc",
+      "answer": "学校宿舍"
+    },
+    {
+      "questionIndex": 5,
+      "subsectionIndex": 0,
+      "question": "您是否有宗教信仰？",
+      "questionType": "sc",
+      "answer": "否"
+    },
+    {
+      "questionIndex": 6,
+      "subsectionIndex": 0,
+      "question": "您是否认识身边有跨性别或性别多元身份的同学/朋友？",
+      "questionType": "sc",
+      "answer": "是"
+    },
+    {
+      "questionIndex": 0,
+      "subsectionIndex": 1,
+      "question": "您对“跨性别”（Transgender）这一概念的了解程度是？",
+      "questionType": "sc",
+      "answer": "比较了解"
+    },
+    {
+      "questionIndex": 1,
+      "subsectionIndex": 1,
+      "question": "您对“性别多元”（如非二元性别、性别流动等）的了解程度是？",
+      "questionType": "sc",
+      "answer": "有基本了解"
+    },
+    {
+      "questionIndex": 2,
+      "subsectionIndex": 1,
+      "question": "您是否在学校课程或讲座中学习过与性别多元相关的知识？",
+      "questionType": "sc",
+      "answer": "不记得"
+    },
+    {
+      "questionIndex": 3,
+      "subsectionIndex": 1,
+      "question": "您主要通过哪些渠道了解跨性别/性别多元相关信息？（可多选）",
+      "questionType": "mc",
+      "answer": [
+        "社交媒体",
+        "身边朋友",
+        "这里"
+      ]
+    },
+    {
+      "questionIndex": 4,
+      "subsectionIndex": 1,
+      "question": "您认为目前社会对跨性别群体的整体接受程度如何？",
+      "questionType": "sc",
+      "answer": "中等"
+    },
+    {
+      "questionIndex": 5,
+      "subsectionIndex": 1,
+      "question": "您认为学校对性别多元学生的重视程度如何？",
+      "questionType": "sc",
+      "answer": "完全不重视"
+    },
+    {
+      "questionIndex": 6,
+      "subsectionIndex": 1,
+      "question": "您是否愿意主动了解更多关于跨性别/性别多元的知识？",
+      "questionType": "sc",
+      "answer": "中立"
+    },
+    {
+      "questionIndex": 0,
+      "subsectionIndex": 2,
+      "question": "我愿意和跨性别/性别多元同学成为普通朋友。",
+      "questionType": "likert",
+      "answer": 2,
+      "score": 4,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 1,
+      "subsectionIndex": 2,
+      "question": "我愿意和跨性别/性别多元同学一起参加小组讨论或团队活动。",
+      "questionType": "likert",
+      "answer": 4,
+      "score": 2,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 2,
+      "subsectionIndex": 2,
+      "question": "我愿意和跨性别/性别多元同学同班上课。",
+      "questionType": "likert",
+      "answer": 2,
+      "score": 2,
+      "isReversed": false
+    },
+    {
+      "questionIndex": 3,
+      "subsectionIndex": 2,
+      "question": "如果可以选择的话，我愿意和跨性别/性别多元同学同住一个宿舍。",
+      "questionType": "likert",
+      "answer": 1,
+      "score": 1,
+      "isReversed": false
+    },
+    {
+      "questionIndex": 4,
+      "subsectionIndex": 2,
+      "question": "如果我的室友是跨性别者，我完全可以接受。",
+      "questionType": "likert",
+      "answer": 3,
+      "score": 3,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 5,
+      "subsectionIndex": 2,
+      "question": "我愿意和跨性别/性别多元同学共用浴室或卫生间。",
+      "questionType": "likert",
+      "answer": 5,
+      "score": 5,
+      "isReversed": false
+    },
+    {
+      "questionIndex": 6,
+      "subsectionIndex": 2,
+      "question": "学校应该为跨性别学生提供独立或中性卫生间。",
+      "questionType": "likert",
+      "answer": 4,
+      "score": 2,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 7,
+      "subsectionIndex": 2,
+      "question": "学校应允许跨性别学生按照其认同的性别使用卫生间。",
+      "questionType": "likert",
+      "answer": 2,
+      "score": 4,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 8,
+      "subsectionIndex": 2,
+      "question": "学校应允许跨性别学生按照其认同的性别使用浴室。",
+      "questionType": "likert",
+      "answer": 4,
+      "score": 2,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 9,
+      "subsectionIndex": 2,
+      "question": "我支持学校开设性别多元相关的选修课程或讲座。",
+      "questionType": "likert",
+      "answer": 3,
+      "score": 3,
+      "isReversed": false
+    },
+    {
+      "questionIndex": 10,
+      "subsectionIndex": 2,
+      "question": "如果看到有人歧视跨性别同学，我会出面制止或劝说。",
+      "questionType": "likert",
+      "answer": 1,
+      "score": 5,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 11,
+      "subsectionIndex": 2,
+      "question": "跨性别学生在校园中应享有和普通学生完全同等的权利。",
+      "questionType": "likert",
+      "answer": 5,
+      "score": 1,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 12,
+      "subsectionIndex": 2,
+      "question": "学校应该对教职工进行性别多元相关培训。",
+      "questionType": "likert",
+      "answer": 2,
+      "score": 4,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 13,
+      "subsectionIndex": 2,
+      "question": "如果我的朋友是跨性别者，我会继续保持友情。",
+      "questionType": "likert",
+      "answer": 4,
+      "score": 4,
+      "isReversed": false
+    },
+    {
+      "questionIndex": 14,
+      "subsectionIndex": 2,
+      "question": "高校应该制定专门政策保护跨性别学生的权益。",
+      "questionType": "likert",
+      "answer": 1,
+      "score": 1,
+      "isReversed": false
+    },
+    {
+      "questionIndex": 15,
+      "subsectionIndex": 2,
+      "question": "我支持跨性别学生参加与其认同性别一致的体育活动。",
+      "questionType": "likert",
+      "answer": 3,
+      "score": 3,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 16,
+      "subsectionIndex": 2,
+      "question": "我在公开场合看到跨性别人士不会感到不舒服。",
+      "questionType": "likert",
+      "answer": 5,
+      "score": 5,
+      "isReversed": false
+    },
+    {
+      "questionIndex": 17,
+      "subsectionIndex": 2,
+      "question": "总体而言，我支持社会和学校对跨性别及性别多元群体采取更包容的态度。",
+      "questionType": "likert",
+      "answer": 3,
+      "score": 3,
+      "isReversed": true
+    },
+    {
+      "questionIndex": 0,
+      "subsectionIndex": 3,
+      "question": "您对学校或社会在性别多元议题上的看法是什么？",
+      "questionType": "text",
+      "answer": null
+    },
+    {
+      "questionIndex": 1,
+      "subsectionIndex": 3,
+      "question": "您对本问卷内容或题目设计有何补充意见？",
+      "questionType": "text",
+      "answer": null
+    },
+    {
+      "questionIndex": 2,
+      "subsectionIndex": 3,
+      "question": "您还有其他想表达的想法吗？",
+      "questionType": "text",
+      "answer": "没有🈚️"
+    }
+  ],
+  "totalDurationSeconds": 79
+}
